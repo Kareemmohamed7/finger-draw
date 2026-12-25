@@ -1,0 +1,5 @@
+site/vendor/vision_wasm_internal.wasm
+site/vendor/hand_landmarker.task
+site/vendor/vision_bundle.mjs
+site/vendor/vision_wasm_internal.js
+.DS_Store
