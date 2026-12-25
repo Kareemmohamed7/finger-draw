@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1" />
+<meta name="theme-color" content="#0b0b0c" />
+<title>ارسم بإصبعك — رسم بالكاميرا</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<canvas id="stage"></canvas>
+
+<div id="topbar">
+  <div class="chip" id="status">جاهز</div>
+  <button class="icon" id="helpBtn" aria-label="تعليمات">؟</button>
+</div>
+
+<div id="picker" aria-label="اختر الصورة">
+  <button class="pic selected" data-src="assets/truck.png" data-name="عربية"><img src="assets/truck.png" alt="عربية" /></button>
+  <button class="pic" data-src="assets/rocket.png" data-name="صاروخ"><img src="assets/rocket.png" alt="صاروخ" /></button>
+  <button class="pic" data-src="assets/cat.png" data-name="قطة"><img src="assets/cat.png" alt="قطة" /></button>
+  <button class="pic" data-src="assets/star.png" data-name="نجمة"><img src="assets/star.png" alt="نجمة" /></button>
+</div>
+
+<div id="bottombar">
+  <button id="startBtn" class="primary">شغّل الكاميرا</button>
+  <div class="row" id="tools" hidden>
+    <button id="clearBtn">امسح</button>
+    <button id="saveBtn">احفظ الصورة</button>
+    <button id="flipBtn">غيّر الكاميرا</button>
+  </div>
+</div>
+
+<div id="hint">اسحب بإصبعك على الشاشة لو التتبع ضاع منك</div>
+
+<div id="sheet" hidden>
+  <div class="card">
+    <h2>إزاي تستخدمها</h2>
+    <ol>
+      <li>اضغط «شغّل الكاميرا» واسمح للمتصفح بالكاميرا.</li>
+      <li>وجّه الموبايل على الترابيزة أو أي سطح.</li>
+      <li>قرّب رأس السبابة من الإبهام (قرصة) وحرّك إيدك — الصورة بتظهر تحت صباعك.</li>
+      <li>افتح إيدك تحرّك من غير رسم. «امسح» يرجّع كل حاجة من الأول.</li>
+      <li>«احفظ الصورة» بتنزّل اللقطة اللي على الشاشة PNG.</li>
+    </ol>
+    <p class="muted">التتبع بيفضل أحسن مع إضاءة ثابتة وسطح مطفي (الرخام اللميع بيعمل انعكاسات).</p>
+    <button id="closeSheet" class="primary">تمام</button>
+  </div>
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
